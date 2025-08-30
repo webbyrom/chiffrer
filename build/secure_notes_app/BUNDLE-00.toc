@@ -1,0 +1,3 @@
+([('secure_notes_app',
+   '/Users/romain/Desktop/SecuriteNotes/dist/secure_notes_app',
+   'EXECUTABLE')],)
